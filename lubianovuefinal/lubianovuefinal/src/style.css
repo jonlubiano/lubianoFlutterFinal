@@ -1,0 +1,52 @@
+/* src/style.css */
+
+/* Define a custom color scheme */
+:root {
+  --primary-color: #007bff; /* Keep Bootstrap blue for contrast */
+  --secondary-color: #6c757d;
+  --bg-light: #f8f9fa; /* Light background */
+  --bg-dark: #343a40; /* Dark background for navbar/cards */
+  --text-color: #212529; /* Dark text */
+  --accent-color: #6f42c1; /* Modern Purple/Indigo accent */
+}
+
+body {
+  background-color: var(--bg-light);
+  color: var(--text-color);
+  line-height: 1.6;
+}
+
+/* Enhancing Card Appearance */
+.card, .jumbotron {
+  border: none; /* Remove harsh default border */
+  border-radius: 12px; /* Smoother edges */
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08); /* Subtle shadow for depth */
+  transition: all 0.3s ease;
+}
+
+/* Improve button aesthetics */
+.btn-primary {
+  background-color: var(--accent-color);
+  border-color: var(--accent-color);
+}
+.btn-primary:hover {
+  background-color: #5a3699; /* Darker purple on hover */
+  border-color: #5a3699;
+}
+
+/* Adjust list items for better spacing */
+.list-group-item {
+  margin-bottom: 8px;
+  border-radius: 8px !important;
+  transition: background-color 0.2s;
+}
+
+.list-group-item:hover {
+  background-color: #e9ecef;
+}
+
+/* Spacing and Typography */
+h1, h2, h3, h4 {
+    margin-bottom: 0.75rem;
+    font-weight: 600; /* Slightly bolder headings */
+}

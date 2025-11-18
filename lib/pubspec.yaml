@@ -1,0 +1,29 @@
+name: lubianovuefinal
+description: A final project task manager application built with Flutter and Dart.
+
+# Prevent accidental publishing
+publish_to: 'none' 
+
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # Dependency required for the Material Design icons
+  cupertino_icons: ^1.0.2
+
+  # ❌ GOOGLE_FONTS HAS BEEN REMOVED
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  
+  flutter_lints: ^2.0.0
+
+flutter:
+  # Enables the Material Icons font
+  uses-material-design: true
